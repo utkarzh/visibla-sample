@@ -1,0 +1,36 @@
+<svg width="757" height="1400" viewBox="0 0 757 1400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g opacity="0.4" filter="url(#filter0_f_417_223)">
+    <g filter="url(#filter1_f_417_223)">
+      <path d="M1590.13 592.367C1225.83 475.963 858.004 255.651 709.619 245.567C443.946 227.514 482.798 645.188 763.765 794.448C1027.41 934.507 2857.49 1077.89 2408.4 794.448C2169.48 643.65 1900.17 691.432 1590.13 592.367Z" fill="#7650E8"/>
+    </g>
+    <g filter="url(#filter2_f_417_223)">
+      <path d="M1403.91 690.787C1039.61 574.383 671.78 354.071 523.395 343.987C257.723 325.934 296.575 743.608 577.542 892.868C841.19 1032.93 2671.27 1176.31 2222.18 892.868C1983.26 742.07 1713.95 789.852 1403.91 690.787Z" fill="#8B65FC"/>
+    </g>
+    <g filter="url(#filter3_f_417_223)">
+      <path d="M1545.81 903.356C1626.6 853.747 1136.45 530.619 823.952 410.633C511.458 290.648 535.944 573.217 799.027 716.965C1018 836.61 1465.02 952.964 1545.81 903.356Z" fill="#05DBC9"/>
+      <path d="M1545.81 903.356C1626.6 853.747 1136.45 530.619 823.952 410.633C511.458 290.648 535.944 573.217 799.027 716.965C1018 836.61 1465.02 952.964 1545.81 903.356Z" stroke="#1BB0F7" stroke-width="19.0723"/>
+    </g>
+  </g>
+  <defs>
+    <filter id="filter0_f_417_223" x="220" y="121" width="2383" height="1059" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="80" result="effect1_foregroundBlur_417_223"/> <!-- Increased stdDeviation for more spread -->
+    </filter>
+    <filter id="filter1_f_417_223" x="411.022" y="125.798" width="2187.18" height="950.984" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="80" result="effect1_foregroundBlur_417_223"/> <!-- Increased stdDeviation for more spread -->
+    </filter>
+    <filter id="filter2_f_417_223" x="0.959991" y="0.379883" width="2634.86" height="1398.66" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="220" result="effect1_foregroundBlur_417_223"/> <!-- Increased stdDeviation for more spread -->
+    </filter>
+    <filter id="filter3_f_417_223" x="465.125" y="255.149" width="1220.07" height="786.473" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="80" result="effect1_foregroundBlur_417_223"/> <!-- Increased stdDeviation for more spread -->
+    </filter>
+  </defs>
+</svg>
